@@ -442,7 +442,17 @@
       "party": {
         "title_other": "{{count}} 人队伍",
         "sub": "{{side}} · 组队排队",
-        "note": "根据 Steam 好友关系推测，可能不准确：会漏掉隐私资料和非好友组成的队伍，分别排队的好友也可能被显示为队伍。"
+        "note": "根据 Steam 好友关系推测，可能不准确：会漏掉隐私资料和非好友组成的队伍，分别排队的好友也可能被显示为队伍。",
+        "guess": {
+          "title_other": "推测的 {{count}} 人队伍",
+          "word": "推测",
+          "friendsLabel": "根据 Steam 好友推测",
+          "friendsSub": "{{side}} · 根据 Steam 好友推测",
+          "friendsNote": "可能不准确：会漏掉隐私资料和非好友组成的队伍，分别排队的好友也可能被显示为队伍。",
+          "rankedLabel": "根据天梯规则推测",
+          "rankedSub": "{{side}} · 根据天梯规则推测",
+          "rankedNote": "天梯比赛会匹配人数相同的队伍，因此可由对方的队伍推断出这支队伍。可能不准确。"
+        }
       },
       "pick": {
         "word": "选人",

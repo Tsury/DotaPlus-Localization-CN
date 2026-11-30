@@ -980,6 +980,7 @@
     "playersCount_other": "{{count}}名玩家",
     "playersTip": "此榜单的玩家数",
     "progressGames": "进度:{{games}} / {{total}}场",
+    "rankUnavailable": "暂无段位信息",
     "recentForm": "近期状态",
     "result": "结果",
     "retry": "重试",

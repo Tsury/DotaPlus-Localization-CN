@@ -427,6 +427,10 @@
       "pptAutoOpenPlaying": {
         "label": "游戏时自动打开比赛窗口"
       },
+      "pptKillAnimations": {
+        "label": "比赛击杀动画",
+        "description": "在比赛窗口中显示连续击杀和击杀连胜播报。"
+      },
       "pptAutoOpenSpectating": {
         "label": "观战时自动打开比赛窗口"
       },

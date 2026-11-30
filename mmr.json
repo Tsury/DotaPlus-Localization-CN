@@ -426,7 +426,6 @@
       "saved": "已保存到 图片\\DotaPlus",
       "openFolder": "打开文件夹",
       "done": "完成",
-      "heroPosition": "{{hero}} {{position}}号位",
       "averagePp": "平均PP",
       "onOverwolf": "Overwolf 上的 DotaPlus",
       "boardFooter": "分数 = 平均PP + 胜场加成，最近365天"

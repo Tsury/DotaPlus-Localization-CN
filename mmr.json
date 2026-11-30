@@ -499,7 +499,7 @@
       "matchTip": "仅显示此对局。它是在图表上选中的。",
       "minutes": "{{value}} 分钟",
       "more_other": "+ 另外 {{count}} 个",
-      "morePeriods": "更早的版本、赛季或日期…",
+      "morePeriods": "更早的版本、赛季或自定义范围…",
       "noFilters": "无筛选",
       "noHero": "没有这个名字的英雄。",
       "noHeroPicked": "未选择英雄。",

@@ -273,6 +273,21 @@
     "estimatedForGraph": "图表估算",
     "ppUnavailable": "PP不可用"
   },
+  "friends": {
+    "title": "好友",
+    "signInTitle": "登录 Steam 即可使用好友功能",
+    "signInHint": "在这台电脑上只需登录一次。登录后才能看到好友及其分享的内容。",
+    "signIn": "登录 Steam",
+    "requests": "好友请求",
+    "noRequests": "没有待处理的好友请求。",
+    "empty": "还没有好友",
+    "settingsConnected": "好友功能已连接 Steam",
+    "errors": {
+      "account-mismatch": "请登录你在这台电脑上玩游戏时使用的 Steam 账号。",
+      "account-unavailable": "请打开 Dota 2，让 DotaPlus 识别你在这台电脑上使用的 Steam 账号。",
+      "unavailable": "暂时无法登录 Steam，请稍后重试。"
+    }
+  },
   "leaderboards": {
     "title": "排行榜",
     "matchHistory": "比赛记录",

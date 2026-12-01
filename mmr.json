@@ -314,8 +314,17 @@
     "since": "{{date}}成为好友",
     "sharesNothing": "还没有向你分享任何内容",
     "sharesWithYou": "好友向你分享的内容",
+    "youShare": "你向好友分享的内容",
+    "shareWith": "向 {{name}} 分享{{what}}",
+    "on": "开",
     "off": "关",
     "noMmr": "好友没有向你分享 MMR。",
+    "mmrTip": "Dota 最近报告的 MMR。",
+    "mmrPending": "好友已向你分享 MMR。Dota 报告后会显示在这里。",
+    "updated": "更新于 {{ago}}",
+    "noUpdates": "暂无更新",
+    "sharedMmr": "{{name}} 分享的 MMR",
+    "favoriteNoMmr": "只有分享了 MMR 的好友才会在这里显示。",
     "favorite": "收藏",
     "unfavorite": "取消收藏",
     "favoriteTip": "收藏。无论是否收藏，你们都还是好友。",
@@ -336,6 +345,14 @@
       "reports": "举报",
       "avoids": "拉黑"
     },
+    "shareLines": {
+      "mmr": "你在 Dota 中的最新 MMR。",
+      "stats": "你的英雄和比赛数据。",
+      "matches": "你已保存的和新的比赛。",
+      "notes": "你的所有笔记，包括新写的。",
+      "reports": "你举报了谁、何时以及原因。比赛中会提醒好友。",
+      "avoids": "你的拉黑名单。比赛中会提醒好友。"
+    },
     "notShared": {
       "notes": "没有向你分享笔记。",
       "reports": "没有向你分享举报。",
@@ -344,7 +361,7 @@
     "said": {
       "sent": "请求已发送。",
       "cancelled": "请求已取消。",
-      "accepted": "你们现在是好友了。",
+      "accepted": "你们现在是好友了。选择要分享的内容。",
       "ignored": "已忽略请求。对方不会收到通知。",
       "blocked": "已屏蔽。对方不会收到通知。",
       "unblocked": "已取消屏蔽。",

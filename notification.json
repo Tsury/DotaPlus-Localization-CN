@@ -1,5 +1,6 @@
 {
   "changeHotkey": "更改快捷键",
+  "inMatch": "比赛进行中",
   "waitingForMatch": {
     "title": "等待比赛",
     "description": "开始一场比赛，统计数据将自动显示。",

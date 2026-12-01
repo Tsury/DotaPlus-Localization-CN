@@ -322,6 +322,10 @@
       "launchDota2OnStartup": {
         "label": "随 DotaPlus 启动 Dota 2"
       },
+      "startPage": {
+        "label": "启动页面",
+        "description": "DotaPlus 启动时显示的页面。"
+      },
       "closeWithDota": {
         "label": "Dota 2 关闭时关闭 DotaPlus"
       },

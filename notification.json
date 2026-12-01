@@ -64,6 +64,23 @@
     "close": "关闭",
     "share": "分享"
   },
+  "friends": {
+    "toast": {
+      "requestTitle": "新的好友请求",
+      "requestFrom": "{{name}} 向你发送了好友请求",
+      "requestSomeone": "有人向你发送了好友请求",
+      "requestsTitle": "新的好友请求",
+      "requestsCount_other": "收到 {{count}} 条新的好友请求",
+      "acceptedTitle": "好友请求已接受",
+      "acceptedBy": "{{name}} 接受了你的好友请求",
+      "acceptedSomeone": "你的好友请求已被接受",
+      "acceptedManyTitle": "好友请求已接受",
+      "acceptedCount_other": "{{count}} 条好友请求已被接受",
+      "mixedTitle": "好友动态",
+      "mixedDetail": "新请求：{{requests}} · 已接受：{{accepted}}"
+    },
+    "openFriends": "打开好友"
+  },
   "home": {
     "summary": {
       "winRate": "胜率",

@@ -460,6 +460,11 @@
         "description": "每周排行榜更新时发送 Windows 通知。主页始终显示这条通知。",
         "aliases": "排行榜 通知"
       },
+      "friendRequestsDesktopNotifications": {
+        "label": "好友请求",
+        "description": "收到新的或已接受的好友请求时发送 Windows 通知。比赛中会等到比赛结束后再显示。好友标签页的计数始终显示。",
+        "aliases": "好友 请求 通知"
+      },
       "autoAccepterDelay": {
         "label": "接受前延迟",
         "description": "超过 15 秒需要 Multicast。",

@@ -355,6 +355,8 @@
       "invalidLink": "这不是 Steam 个人资料链接。",
       "self": "这是你自己的个人资料。",
       "youBlocked": "你已屏蔽该玩家，请先取消屏蔽。",
+      "incomingRequest": "这位玩家已向你发送好友请求。请在「好友请求」中接受。",
+      "alreadyFriends": "你和这位玩家已经是好友。",
       "gone": "这个请求已经不在等待处理了。"
     }
   },

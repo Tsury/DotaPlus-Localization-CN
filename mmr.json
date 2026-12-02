@@ -470,7 +470,11 @@
       "incomingRequest": "这位玩家已向你发送好友请求。请在「好友请求」中接受。",
       "alreadyFriends": "你和这位玩家已经是好友。",
       "gone": "这个请求已经不在等待处理了。"
-    }
+    },
+    "sharedBy": "由 {{name}} 分享",
+    "noMatchHistory": "这位好友没有分享比赛记录。",
+    "statsValue_other": "<b>{{count}}</b> 场 · <b>{{rate}}%</b>",
+    "statsTip_other": "已记录的 {{count}} 场比赛中赢了 {{wins}} 场。"
   },
   "leaderboards": {
     "title": "排行榜",
@@ -956,7 +960,8 @@
         "local": "你的其他账号",
         "favorite": "★ 收藏",
         "winStreak": "{{n}} 连胜",
-        "lossStreak": "{{n}} 连败"
+        "lossStreak": "{{n}} 连败",
+        "friend": "好友"
       },
       "rank": {
         "title": "段位",

@@ -410,14 +410,6 @@
         "mutual": "同队 · 对阵",
         "mutualTip": "你与该玩家同队时和对阵时的战绩。"
       },
-      "heat": {
-        "none": "{{label}}：无比赛",
-        "strong": "明显",
-        "even": "接近持平",
-        "weak": "较弱",
-        "tooFew": "场次太少",
-        "detail_other": "{{kind}}：{{count}} 场中胜率 {{rate}}%"
-      },
       "inARow": "连续",
       "matchCount_other": "{{count}} 场",
       "lifeMatches_other": "全部时间 {{count}} 场",
@@ -521,7 +513,6 @@
       "waitingAssign": "等待选人 · 分配英雄",
       "withMeMatches_other": "与你同队或对阵 {{count}} 场",
       "withMeNone": "没有与你同队或对阵的比赛",
-      "withMeRate": "与你同队或对阵：他们的胜率",
       "wonOf_other": "{{count}} 场中胜率 {{rate}}%",
       "best": "最佳",
       "sharedAgo": {

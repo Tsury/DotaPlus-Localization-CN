@@ -667,6 +667,7 @@
         "avoidMark": "避选列表：打开英雄偏好设置"
       },
       "allPositions": "所有位置",
+      "ratePosition": "{{position}} 号位",
       "positionTitle": "{{position}}号位 · {{name}}",
       "positionPrevious": "上一位置",
       "positionNext": "下一位置",

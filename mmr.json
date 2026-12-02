@@ -459,7 +459,7 @@
       "avoids_other": "拉黑了 {{count}} 名玩家"
     },
     "said": {
-      "sent": "请求已发送。",
+      "sent": "请求已发送。在对方回复前，它会占用你的一个名额。",
       "cancelled": "请求已取消。",
       "accepted": "你们现在是好友了。选择要分享的内容。",
       "ignored": "已忽略请求。对方不会收到通知。",
@@ -476,7 +476,8 @@
       "alreadyFriends": "你和这位玩家已经是好友。",
       "gone": "这个请求已经不在等待处理了。",
       "linkCopied": "邀请链接已复制。",
-      "linkOff": "这个邀请链接已关闭。"
+      "linkOff": "这个邀请链接已关闭。",
+      "full": "你的好友列表已满。"
     },
     "sharedBy": "由 {{name}} 分享",
     "noMatchHistory": "这位好友没有分享比赛记录。",
@@ -511,7 +512,25 @@
       "notNow": "暂不",
       "offTitle": "这个邀请链接已关闭",
       "offText": "请向你的好友要一个新链接。"
-    }
+    },
+    "placesUsed": "已用 {{used}}/{{places}} 个名额",
+    "placesShort": "<b>{{used}}</b>/{{places}}",
+    "placesHint": "每位好友和你发出的每个请求各占一个名额。",
+    "placesFree": "Multicast 可将上限提高到 100。",
+    "placesMulticast": "Multicast 为你提供 100 个名额。",
+    "withMulticast": "Multicast 可达 100",
+    "getMulticast": "获取 Multicast",
+    "close": "关闭",
+    "fullTitle": "你的好友列表已满",
+    "fullText": "获取 Multicast 可拥有 100 位好友，或删除一位好友。",
+    "fullTextEnded": "你的好友超过 5 位。请重新订阅 Multicast 或删除一位好友。",
+    "fullNote": "列表已满。删除一位好友或获取 Multicast 后才能发送或接受请求。",
+    "endedNote_other": "Multicast 已结束。你最早的 5 位好友会继续更新，较新的 {{count}} 位好友已冻结。好友超过 5 位时，你无法发送或接受请求。",
+    "frozen": "已冻结",
+    "frozenTip": "Multicast 结束后已冻结。订阅或有空位后会再次更新。",
+    "frozenNote": "Multicast 结束后已冻结。你看到的是好友最后分享的内容。订阅或有空位后会再次更新。你的好友仍会收到你的更新。",
+    "mmrFrozenTip": "冻结前的最后一次 MMR。",
+    "frozenShared": "已冻结。当你拥有 Multicast 或为该好友腾出空位后会再次更新。"
   },
   "leaderboards": {
     "title": "排行榜",

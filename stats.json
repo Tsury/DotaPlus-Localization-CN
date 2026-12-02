@@ -435,6 +435,21 @@
         "privateTitle": "隐私资料",
         "privateNote": "比赛记录、位置和英雄均已隐藏。"
       },
+      "friends": {
+        "you": "你",
+        "noteFrom": "{{name}} 的备注",
+        "notes_other": "{{count}} 条备注",
+        "reportedBy": "举报人",
+        "avoidedBy": "避开人",
+        "reasons": {
+          "toxicChat": "文字辱骂",
+          "toxicVoice": "语音辱骂",
+          "smurfing": "小号",
+          "griefing": "故意破坏比赛",
+          "cheating": "作弊",
+          "roleAbuse": "不打所选位置"
+        }
+      },
       "missing": {
         "disabledShort": "统计已关闭",
         "privateShort": "隐私资料",

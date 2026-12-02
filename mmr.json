@@ -453,6 +453,11 @@
       "reports": "没有向你分享举报。",
       "avoids": "没有向你分享拉黑名单。"
     },
+    "shared": {
+      "notes_other": "{{count}} 条笔记",
+      "reports_other": "举报了 {{count}} 名玩家",
+      "avoids_other": "拉黑了 {{count}} 名玩家"
+    },
     "said": {
       "sent": "请求已发送。",
       "cancelled": "请求已取消。",

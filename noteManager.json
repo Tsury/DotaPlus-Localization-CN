@@ -312,5 +312,10 @@
     "inviteShort": "举报和避开记录变成笔记",
     "inviteLine": "你在 Dota 中举报或避开的每位玩家，附带名字和头像。",
     "notNow": "以后再说"
+  },
+  "friends": {
+    "noteFrom": "{{name}} 的笔记",
+    "reportedBy": "由 {{name}} 举报",
+    "avoidedBy": "被 {{name}} 拉黑"
   }
 }

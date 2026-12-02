@@ -229,7 +229,11 @@
       "closeMatchup": "势均力敌：双方英雄都没有明显优势。",
       "winsMore": "{{winner}}对阵{{loser}}时胜率更高。",
       "result": "结果",
-      "lastOf_other": "{{count}} 场中的最近 {{shown}} 场"
+      "lastOf_other": "{{count}} 场中的最近 {{shown}} 场",
+      "shownHere": "此处显示",
+      "sharedMmr": "{{mmr}} MMR",
+      "medalAtMmr": "该 MMR 对应的勋章",
+      "sharedOlder": "比公开段位更早，因此勋章保持公开段位。"
     },
     "head": {
       "meta": {
@@ -358,7 +362,8 @@
       "averagePp": "平均 PP",
       "bestPp": "最佳 PP",
       "pickedHere": "本场比赛选用。",
-      "someOf_other": "{{count}} 场中的 {{shown}} 场"
+      "someOf_other": "{{count}} 场中的 {{shown}} 场",
+      "lifeUnknown": "总场次未知"
     },
     "table": {
       "allTime": "全部时间",
@@ -503,7 +508,13 @@
       "withMeNone": "没有与你同队或对阵的比赛",
       "withMeRate": "与你同队或对阵：他们的胜率",
       "wonOf_other": "{{count}} 场中胜率 {{rate}}%",
-      "best": "最佳"
+      "best": "最佳",
+      "sharedAgo": {
+        "minutes_other": "{{count}}分钟",
+        "hours_other": "{{count}}小时",
+        "days_other": "{{count}}天",
+        "weeks_other": "{{count}}周"
+      }
     },
     "bottom": {
       "waiting": "等待选人",

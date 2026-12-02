@@ -15,8 +15,7 @@
     },
     "overlayMissing": "Overwolf 游戏内覆盖层未启动",
     "overlayImpact": "在覆盖层恢复前，快捷键、PP 和对局内统计均不可用。",
-    "dataMissing": "缺少游戏数据",
-    "dataImpact": "缺少游戏数据时，选人助手、PP 和对局内统计均不可用。",
+    "dataImpact": "重启 Dota 2 前，选人助手、PP 和对局内统计均不可用。",
     "openHome": "前往首页查看解决方法",
     "flagsSet": "Dota 2 启动选项已设置",
     "addFlags": "在 Steam 中添加以下 Dota 2 启动选项",
@@ -126,6 +125,15 @@
     }
   },
   "restartDota": {
+    "dataTitle": "需要重启 Dota 2",
+    "dataDescription": "DotaPlus 未收到 Dota 2 的游戏数据。在 Dota 2 运行期间重启 Overwolf 时，可能会出现此问题。请重启 Dota 2 以恢复选人助手、PP 和对局内统计。",
+    "draftTitle": "选人助手不可用",
+    "draftDescription": "DotaPlus 未收到 Dota 2 的游戏数据。请重启 Dota 2 以恢复选人助手。",
+    "openHome": "前往首页重启 Dota 2",
+    "confirm": "再次点击以重启",
+    "reconnect": "你需要重新连接到对局。",
+    "mayReconnect": "如果你正在对局中，重启后需要重新连接。",
+    "expired": "未重启。Dota 2 仍在运行。",
     "busy": "正在重启 Dota 2…",
     "action": "重启 Dota 2",
     "failed": "Dota 2 未能重启。请重试，或自行重启。"

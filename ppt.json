@@ -61,6 +61,8 @@
     "itemFirst": "首次",
     "bought": "购买时间",
     "usual": "通常时间",
+    "itemNext": "接下来",
+    "itemNextTooltip": "通常接下来会购买此物品。",
     "oldest": "最早",
     "latest": "最近",
     "bars": "柱状图",

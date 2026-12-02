@@ -247,7 +247,8 @@
       "steam": "Steam 账户关联",
       "hotkeysDraft": "选人窗口",
       "subscription": "Multicast",
-      "tour": "导览"
+      "tour": "导览",
+      "matchAlerts": "比赛提醒"
     },
     "choices": {
       "on": "开",
@@ -443,14 +444,6 @@
         "description": "按所有玩家达到的最高值缩放每张图表。",
         "aliases": "归一化"
       },
-      "playNoteNotification": {
-        "label": "有笔记的玩家提示音",
-        "aliases": "笔记 声音"
-      },
-      "playReportedPlayerNotification": {
-        "label": "你举报过的玩家提示音",
-        "aliases": "举报 声音"
-      },
       "notificationVol": {
         "label": "音量",
         "aliases": "音量 声音 通知"
@@ -516,6 +509,36 @@
         "description": "新版 DotaPlus 的简短导览。",
         "aliases": "导览 欢迎 引导 教程 介绍 帮助",
         "button": "开始导览"
+      },
+      "alertYourNotes": {
+        "label": "你的笔记",
+        "description": "你写过笔记的玩家。",
+        "aliases": "笔记 声音 提醒"
+      },
+      "alertYourReports": {
+        "label": "你的举报",
+        "description": "你举报过的玩家。",
+        "aliases": "举报 声音 提醒"
+      },
+      "alertYourAvoids": {
+        "label": "你的避开",
+        "description": "在你避开列表中的玩家。",
+        "aliases": "避开 声音 提醒"
+      },
+      "alertFriendNotes": {
+        "label": "好友的笔记",
+        "description": "好友分享的笔记中的玩家。",
+        "aliases": "好友 笔记 声音 提醒"
+      },
+      "alertFriendReports": {
+        "label": "好友的举报",
+        "description": "好友举报过的玩家。",
+        "aliases": "好友 举报 声音 提醒"
+      },
+      "alertFriendAvoids": {
+        "label": "好友的避开",
+        "description": "在好友避开列表中的玩家。",
+        "aliases": "好友 避开 声音 提醒"
       }
     },
     "pool": {
@@ -631,6 +654,10 @@
         "ended": "是你主动取消的？无需任何操作。",
         "manage": "在浏览器中打开付款页面。你可以在那里更改方案、付款方式或取消订阅。"
       }
+    },
+    "matchAlerts": {
+      "alert": "提醒",
+      "sound": "提示音"
     }
   },
   "bias": {

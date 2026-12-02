@@ -100,7 +100,14 @@
     "matchEnded": "比赛已结束。不要忘记添加玩家备注！",
     "newMmrInfo": "有新的MMR信息！点击查看。",
     "viewCurrentMatchNotes": "查看本场比赛的备注",
-    "foundNotes_other": "在本场比赛中发现了 {{count}} 个玩家的笔记"
+    "alerts": {
+      "yourNotes": "你的备注",
+      "yourReports": "你举报过",
+      "yourAvoids": "在你的避开列表中",
+      "friendNotes": "{{friends}} 的备注",
+      "friendReports": "举报人：{{friends}}",
+      "friendAvoids": "避开人：{{friends}}"
+    }
   },
   "ally": "友方",
   "enemy": "敌方",

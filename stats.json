@@ -99,7 +99,6 @@
   "messages": {
     "matchEnded": "比赛已结束。不要忘记添加玩家备注！",
     "newMmrInfo": "有新的MMR信息！点击查看。",
-    "viewCurrentMatchNotes": "查看本场比赛的备注",
     "alerts": {
       "yourNotes": "你的备注",
       "yourReports": "你举报过",

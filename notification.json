@@ -22,6 +22,7 @@
     "addFlags": "在 Steam 中添加以下 Dota 2 启动选项",
     "repairNote": "DotaPlus 会关闭 Steam，保留现有选项并添加这些选项，然后重新启动 Steam。",
     "inMatchNote": "对局结束后可用。关闭 Steam 也会关闭 Dota 2。",
+    "repairUnconfirmedNote": "DotaPlus 无法确认你是否已退出对局。请先关闭 Dota 2，再在 Steam 中添加启动选项。",
     "repairingNote": "Steam 正在关闭，稍后会重新启动。其他启动选项会保留。",
     "repair": "自动设置启动选项",
     "repairing": "正在设置启动选项…",

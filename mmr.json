@@ -390,7 +390,7 @@
     "sent": "已发送",
     "sentAgo": "{{ago}}发送",
     "copyInvite": "复制邀请消息",
-    "copyInviteTip": "一条可以直接粘贴到聊天里的消息。",
+    "copyInviteTip": "一条带有你的邀请链接、可以直接粘贴到聊天里的消息。",
     "copied": "已复制",
     "inviteMessage": "我在 DotaPlus 里给你发了好友请求。打开 DotaPlus 个人资料里的“好友”标签页即可接受。",
     "cancel": "取消",
@@ -469,12 +469,44 @@
       "youBlocked": "你已屏蔽该玩家，请先取消屏蔽。",
       "incomingRequest": "这位玩家已向你发送好友请求。请在「好友请求」中接受。",
       "alreadyFriends": "你和这位玩家已经是好友。",
-      "gone": "这个请求已经不在等待处理了。"
+      "gone": "这个请求已经不在等待处理了。",
+      "linkCopied": "邀请链接已复制。",
+      "linkOff": "这个邀请链接已关闭。"
     },
     "sharedBy": "由 {{name}} 分享",
     "noMatchHistory": "这位好友没有分享比赛记录。",
     "statsValue_other": "<b>{{count}}</b> 场 · <b>{{rate}}%</b>",
-    "statsTip_other": "已记录的 {{count}} 场比赛中赢了 {{wins}} 场。"
+    "statsTip_other": "已记录的 {{count}} 场比赛中赢了 {{wins}} 场。",
+    "inviteMessageLink": "我在 DotaPlus 里给你发了好友请求。打开这个链接即可答复：{{link}}",
+    "inviteHint": "在聊天里分享一个链接。每个请求都由你批准。",
+    "createInvite": "创建邀请链接",
+    "inviteLink": "邀请链接",
+    "copy": "复制",
+    "linkOn": "链接已开启",
+    "linkOff": "链接已关闭",
+    "inviteOnOffTip": "关闭后，这个链接不再接受新请求。已发送的请求会继续等待。",
+    "request": {
+      "send": "发送好友请求",
+      "sendTip": "邀请 {{name}} 成为你的 DotaPlus 好友。你们各自选择要分享的内容。",
+      "sent": "请求已发送",
+      "sentTip": "正在等待 {{name}} 答复。请求不会过期。",
+      "cancelTip": "取消这个请求。",
+      "friendsTip": "自 {{date}} 起成为好友。分享设置在“好友”标签页。",
+      "incoming": "向你发来了请求",
+      "incomingTip": "{{ago}}向你发来了好友请求。",
+      "nowFriends": "你和 {{name}} 现在是好友了。"
+    },
+    "invited": {
+      "title": "好友邀请",
+      "line": "邀请你成为 DotaPlus 好友",
+      "signIn": "登录 Steam 即可发送请求。",
+      "signedIn": "已登录为 <b>{{me}}</b>。{{name}} 会看到你的 Steam 个人资料，并可以接受请求。",
+      "sent": "请求已发送。{{name}} 接受后你们就是好友。",
+      "openFriends": "打开好友",
+      "notNow": "暂不",
+      "offTitle": "这个邀请链接已关闭",
+      "offText": "请向你的好友要一个新链接。"
+    }
   },
   "leaderboards": {
     "title": "排行榜",

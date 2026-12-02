@@ -1,6 +1,33 @@
 {
   "changeHotkey": "更改快捷键",
   "inMatch": "比赛进行中",
+  "dotaConnection": {
+    "label": "Dota 2 连接状态",
+    "overlay": "游戏内覆盖层",
+    "gameData": "游戏数据",
+    "states": {
+      "closed": "Dota 2 已关闭",
+      "checking": "正在检查…",
+      "running": "运行中",
+      "receiving": "接收中",
+      "missing": "缺失",
+      "disabled": "已禁用"
+    },
+    "overlayMissing": "Overwolf 游戏内覆盖层未启动",
+    "overlayImpact": "在覆盖层恢复前，快捷键、PP 和对局内统计均不可用。",
+    "dataMissing": "缺少游戏数据",
+    "dataImpact": "缺少游戏数据时，选人助手、PP 和对局内统计均不可用。",
+    "openHome": "前往首页查看解决方法",
+    "flagsSet": "Dota 2 启动选项已设置",
+    "addFlags": "在 Steam 中添加以下 Dota 2 启动选项",
+    "repairNote": "DotaPlus 会关闭 Steam，保留现有选项并添加这些选项，然后重新启动 Steam。",
+    "inMatchNote": "对局结束后可用。关闭 Steam 也会关闭 Dota 2。",
+    "repairingNote": "Steam 正在关闭，稍后会重新启动。其他启动选项会保留。",
+    "repair": "自动设置启动选项",
+    "repairing": "正在设置启动选项…",
+    "closeOverlays": "关闭其他游戏内覆盖层，例如帧率计数器。",
+    "restartOverwolf": "关闭 Dota 2，重启 Overwolf，然后重新启动 Dota 2。"
+  },
   "waitingForMatch": {
     "title": "等待比赛",
     "description": "开始一场比赛，统计数据将自动显示。",

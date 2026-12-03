@@ -14,7 +14,12 @@
     "onePerPoint": "每个数据点对应 1 场比赛",
     "shortPeriod": "有图表数据的比赛少于 {{limit}} 场，默认逐场显示。",
     "averageOf": "近 {{count}} 场平均",
-    "benchmarkHelp": "按角色统计：实线表示此前 50 场胜局的 10 分钟净资产中位数，虚线表示败局的中位数。",
+    "benchmarkHelp": "实线表示此前 50 场胜局的中位数，虚线表示此前 50 场败局的中位数。分组图表按组计算。",
+    "outcomeFitHelp": "实线表示胜局中两项数据的关系，虚线表示败局中的关系。",
+    "trendLine": "趋势线",
+    "trendLineHelp": "显示图表的整体变化方向。",
+    "winLossLines": "胜负趋势线",
+    "winLossLinesHelp": "比较胜局和败局中的表现。",
     "collapse": "折叠图表",
     "eachMatch": "每场比赛",
     "guideLosses": "败局",
@@ -36,6 +41,9 @@
     "core": "核心",
     "counterpart": "同位置对手",
     "customize": "自定义",
+    "editHelp": "在图表编辑器中修改此预设。",
+    "edit": "编辑",
+    "customizeHelp": "在图表编辑器中以此图表为基础创建自己的图表。",
     "dateUtc": "日期（UTC）",
     "delete": "删除",
     "deleted": "已删除预设",
@@ -68,8 +76,7 @@
     "mainRole": "你的主要职责",
     "marker": {
       "patch": "版本",
-      "season": "天梯赛季",
-      "trend": "趋势"
+      "season": "天梯赛季"
     },
     "matchId": "比赛 ID",
     "measure": "指标",

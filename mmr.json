@@ -1,5 +1,18 @@
 {
   "charts": {
+    "averageHelp": "取本场和前 {{previous}} 场的平均值，减少剧烈波动。",
+    "eachMatchHelp": "单独显示每场比赛，方便找出表现突出的场次。",
+    "groupAverage": "缩小后，每组显示组内比赛的平均值。",
+    "groupedHelp": "缩小后，一个数据点可能包含多场比赛。",
+    "heightCollapsed": "图表已折叠",
+    "heightNext": "下一状态：{{height}}",
+    "heightShort": "矮图表",
+    "heightTall": "高图表",
+    "imageFailed": "无法保存图表图片",
+    "matches": "比赛场次",
+    "matchesPerPoint": "每个数据点最多包含 {{max}} 场比赛",
+    "onePerPoint": "每个数据点对应 1 场比赛",
+    "shortPeriod": "有图表数据的比赛少于 {{limit}} 场，默认逐场显示。",
     "averageOf": "近 {{count}} 场平均",
     "benchmarkHelp": "按角色统计：实线表示此前 50 场胜局的 10 分钟净资产中位数，虚线表示败局的中位数。",
     "collapse": "折叠图表",

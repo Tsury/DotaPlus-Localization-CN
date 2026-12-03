@@ -19,7 +19,7 @@
     "trendLine": "趋势线",
     "trendLineHelp": "显示图表的整体变化方向。",
     "winLossLines": "胜负趋势线",
-    "winLossLinesHelp": "比较胜局和败局中的表现。",
+    "winLossLinesHelp": "你近期获胜和失利时的典型表现。",
     "collapse": "折叠图表",
     "eachMatch": "每场比赛",
     "guideLosses": "败局",

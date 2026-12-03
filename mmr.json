@@ -732,8 +732,8 @@
         "probableRole": "最可能的角色。敌方的角色根据此前的比赛推测。"
       },
       "rankCard": {
-        "season": "本赛季段位",
-        "noSeason": "本赛季无段位",
+        "season": "段位 · {{season}}",
+        "noSeason": "无段位 · {{season}}",
         "previous": "上赛季"
       }
     },
@@ -1030,9 +1030,8 @@
         "behavior": "行为分"
       },
       "season": {
-        "tip": "本赛季的天梯比赛",
-        "title": "当前赛季",
-        "ranked": "天梯",
+        "tip": "比赛 · {{season}}",
+        "title": "{{season}} 天梯赛季",
         "matches": "比赛",
         "winRate": "胜率",
         "mmr": "MMR Δ",
@@ -1159,8 +1158,8 @@
       "noMmrNote": "尚未记录 MMR。",
       "winsToNext": "预计升段所需胜场",
       "perWin": "每场胜利平均获得的 MMR",
-      "seasonWins_other": "本赛季 {{count}} 场中胜 {{wins}} 场",
-      "winRateTip": "赛季胜率，来自本赛季的天梯比赛",
+      "seasonWins_other": "{{count}} 场中胜 {{wins}} 场",
+      "winRateTip": "胜率 · {{season}}",
       "pp": "赛季平均",
       "rolesLabel": "所选比赛中的位置表现",
       "fromSelected": "来自所选比赛。",

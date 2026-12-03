@@ -1,5 +1,18 @@
 {
   "charts": {
+    "averageOf": "近 {{count}} 场平均",
+    "benchmarkHelp": "按角色统计：实线表示此前 50 场胜局的 10 分钟净资产中位数，虚线表示败局的中位数。",
+    "collapse": "折叠图表",
+    "eachMatch": "每场比赛",
+    "guideLosses": "败局",
+    "guideWins": "胜局",
+    "matchCount_few": "{{count}} 场比赛",
+    "matchCount_many": "{{count}} 场比赛",
+    "matchCount_one": "{{count}} 场比赛",
+    "matchCount_other": "{{count}} 场比赛",
+    "more": "更多",
+    "mostPlayed": "常用英雄",
+    "pinHelp": "点击固定此卡片",
     "zoomIn": "放大",
     "all": "全部",
     "byDate": "按日期",

@@ -175,10 +175,9 @@
     "freeOneWindow": {
       "title": "Multicast 包含单窗口模式",
       "description": "在一个窗口中查看所有页面，且无广告。",
-      "startTrial": "开始免费试用",
       "notNow": "暂不",
       "hint": "Multicast 支持附加页面",
-      "tryFree": "免费试用"
+      "checkItOut": "了解详情"
     },
     "attachTip": "将此页面附加回来",
     "detached": "在单独的窗口中",

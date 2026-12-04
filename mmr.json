@@ -251,6 +251,8 @@
     "unreadableFile": "此文件不是个人资料备份",
     "unreadablePc": "无法读取本机备份",
     "unreadablePcHint": "文件可能已损坏。请重试或选择其他来源恢复。",
+    "recoveringPc": "DotaPlus 会保留旧文件并创建新的备份。",
+    "recoveredPc": "DotaPlus 已创建新的备份。旧文件位置：{{path}}",
     "updated": "更新",
     "updatedTip": "两边都有，但备份中的数据更完整，例如包含录像结果。",
     "willRetry": "无法保存。DotaPlus 会重试。",

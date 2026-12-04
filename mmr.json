@@ -686,7 +686,7 @@
     "close": "关闭",
     "fullTitle": "你的好友列表已满",
     "fullText": "获取 Multicast 可拥有 100 位好友，或删除一位好友。",
-    "fullTextEnded": "你的好友超过 5 位。请重新订阅 Multicast 或删除一位好友。",
+    "fullTextEnded": "你的好友超过 5 位。请重新订阅 Multicast 或腾出一个好友名额。",
     "fullNote": "列表已满。删除一位好友或获取 Multicast 后才能发送或接受请求。",
     "endedNote_other": "Multicast 已结束。你最早的 5 位好友会继续更新，较新的 {{count}} 位好友已冻结。好友超过 5 位时，你无法发送或接受请求。",
     "frozen": "已冻结",

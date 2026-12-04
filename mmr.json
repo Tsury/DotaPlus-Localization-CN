@@ -1383,7 +1383,6 @@
     "lastMatch": "最近比赛",
     "lost": "负",
     "noFavorites": "你还没有收藏",
-    "noFavoritesPop": "你还没有收藏。点击玩家榜单行或领奖台上的星标,他们会显示在这里。",
     "noFavoritesText": "点击玩家榜单行或领奖台上的星标即可收藏。他们会显示在这里,点击一次即可打开其比赛记录。",
     "noRecentGames": "没有近期比赛",
     "onBoards_other": "上榜{{count}}个",

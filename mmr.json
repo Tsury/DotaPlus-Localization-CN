@@ -1007,9 +1007,7 @@
       "kinds": {
         "you": "你",
         "youHint": "你的账号：当前连接的 Steam 账号",
-        "local": "你的账号",
         "localHint": "你的其他账号：之前曾在这台电脑上连接",
-        "followed": "收藏",
         "followedHint": "收藏的资料"
       },
       "profiles": {
@@ -1163,12 +1161,13 @@
     },
     "page": {
       "ident": {
-        "you": "你的资料",
-        "local": "你的其他账号",
-        "favorite": "★ 收藏",
+        "activity": "近期比赛",
+        "lastMatch": "上场 {{elapsed}}",
+        "lastMatchLabel": "上一场比赛",
+        "week": "7 天 {{n}} 场",
+        "weekLabel": "过去 7 天的场次",
         "winStreak": "{{n}} 连胜",
-        "lossStreak": "{{n}} 连败",
-        "friend": "好友"
+        "lossStreak": "{{n}} 连败"
       },
       "rank": {
         "title": "段位",
@@ -1320,8 +1319,6 @@
       "boardsNote": "当前资料的排行榜。返回比赛记录后会再次显示英雄池。"
     },
     "journal": {
-      "winStreak_other": "{{count}} 连胜",
-      "lossStreak_other": "{{count}} 连败",
       "noMmr": "下一场天梯比赛后会显示 MMR。",
       "activity": "活跃度",
       "activitySub_other": "最近 {{count}} 周 · 点击某天",

@@ -560,6 +560,16 @@
     "addFriend": "添加好友",
     "linkLabel": "Steam 个人资料链接",
     "linkPlaceholder": "粘贴 Steam 个人资料链接",
+    "picker": {
+      "label": "对局中的玩家",
+      "teammates": "队友",
+      "opponents": "对手",
+      "empty": "暂无玩家",
+      "emptyHint": "与你同局的玩家会显示在这里。",
+      "noResults": "没有匹配的玩家",
+      "loading": "正在加载玩家…",
+      "unavailable": "无法加载玩家"
+    },
     "send": "发送请求",
     "sent": "已发送",
     "sentAgo": "{{ago}}发送",

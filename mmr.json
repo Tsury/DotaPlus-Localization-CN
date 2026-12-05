@@ -529,7 +529,6 @@
     "mmr": "MMR",
     "pp": "PP",
     "confidenceFull": "置信度",
-    "trend": "走势",
     "estimatedForGraph": "图表估算",
     "ppUnavailable": "PP不可用"
   },
@@ -999,21 +998,8 @@
     },
     "header": {
       "graph": {
-        "modes": "图表",
-        "sources": "图表比赛",
-        "last": "最近{{n}}场",
-        "recent": "近期",
-        "filtered": "已筛选",
-        "emptyTitle": "没有可绘制的比赛",
-        "emptyBody": "有比赛后图表会自动填充。",
-        "hint": "悬停某个点查看比赛。点击只显示该场比赛。",
-        "lane": "{{lane}}",
-        "radiant": "天辉",
-        "dire": "夜魇",
         "kda": "击 / 死 / 助",
-        "tbd": "待定",
-        "played": "比赛时间",
-        "click": "点击只显示该场比赛"
+        "played": "比赛时间"
       },
       "tabs": {
         "label": "资料分区"
@@ -1230,14 +1216,6 @@
         "clear": "点击再次显示所有英雄。",
         "choose": "点击只显示此英雄的比赛。",
         "none": "还没有比赛"
-      },
-      "charts": {
-        "noData": "无数据",
-        "last": "最近 {{n}} 场比赛",
-        "won": "胜",
-        "lost": "负",
-        "trend": "趋势",
-        "hint": "点击一个点，只显示该场比赛。"
       },
       "query": {
         "where": "条件",

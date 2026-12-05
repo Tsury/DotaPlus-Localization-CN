@@ -1,5 +1,15 @@
 {
   "charts": {
+    "addTile": "添加图表",
+    "dashboard": "图表面板",
+    "emptyDashboard": "图表面板为空",
+    "emptyDashboardHelp": "添加图表即可并排查看。",
+    "moveTile": "用方向键移动「{{name}}」，按住 Shift 并使用方向键调整大小",
+    "onDashboard": "已在面板上",
+    "openTile": "打开「{{name}}」",
+    "removeTile": "从面板移除「{{name}}」",
+    "savedCharts": "已保存的图表",
+    "starterCharts": "使用初始图表",
     "averageHelp": "取本场和前 {{previous}} 场的平均值，减少剧烈波动。",
     "eachMatchHelp": "单独显示每场比赛，方便找出表现突出的场次。",
     "groupAverage": "缩小后，每组显示组内比赛的平均值。",

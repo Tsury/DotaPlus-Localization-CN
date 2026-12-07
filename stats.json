@@ -327,7 +327,9 @@
       "writeFirst": "请先填写备注",
       "save": "保存",
       "waitingTitle": "等待比赛",
-      "waitingBody": "Dota 2 找到你的下一场比赛后将载入统计。"
+      "waitingBody": "Dota 2 找到你的下一场比赛后将载入统计。",
+      "unsupportedTitle": "不支持此模式",
+      "unsupportedBody": "选人助手仅支持常规比赛和加速模式，不支持 PvE 和自定义游戏。"
     },
     "sheet": {
       "party": "组队",

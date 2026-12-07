@@ -312,8 +312,6 @@
         "avoidLine": "你选择避开此玩家"
       },
       "facts": {
-        "server": "服务器",
-        "serverPending": "游戏暂未提供服务器信息。",
         "average": "{{team}}平均段位",
         "public": "公开",
         "publicTip": "比赛记录公开的玩家。",

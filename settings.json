@@ -69,9 +69,7 @@
     },
     "periodCategory": {
       "today": "今天",
-      "period": "本年度",
-      "season": "赛季",
-      "patch": "版本"
+      "season": "赛季"
     }
   },
   "error": {

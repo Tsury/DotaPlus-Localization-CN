@@ -22,8 +22,7 @@
     "xpm": "XPM",
     "counter": "克制",
     "synergy": "配合",
-    "disabled": "已禁用",
-    "pickRate": "选取率"
+    "disabled": "已禁用"
   },
   "matchups": {
     "assignForStats": "分配英雄以查看统计…"
@@ -49,7 +48,6 @@
     "allRandom": "随机模式",
     "captainsMode": "队长模式",
     "turbo": "快速模式",
-    "abilityDraft": "技能征召",
     "captainsDraft": "队长征召"
   },
   "ranked": "天梯",
@@ -112,14 +110,10 @@
   "enemy": "敌方",
   "recentMatchesWithMeTooltip": "与你一起或对立过的近期比赛；加深对该玩家的了解。",
   "playerInfo": {
-    "partyIndicator": "通过Steam好友判断组队关系，仅供参考。",
     "roleGuess": "最可能的位置(对敌方为历史推测)",
     "positionGuess": "最可能的位置(基于当前比赛数据)",
-    "playerNote": "你有该玩家的笔记。",
     "reportedPlayer": "你以前举报过该玩家。",
-    "playerNoteAndReported": "你有该玩家的笔记，并且以前举报过该玩家。",
-    "avoidedPlayer": "此玩家在你的避开列表中。",
-    "avoidedPlayerWithNote": "已避开的玩家，且有笔记。"
+    "avoidedPlayer": "此玩家在你的避开列表中。"
   },
   "tooltips": {
     "smurf": {
@@ -134,13 +128,6 @@
   "heroesSelect": {
     "noResults": "无结果",
     "unassign": "取消指定"
-  },
-  "spammer": {
-    "heavy": "此玩家最近疯狂使用该英雄 - 很可能会选",
-    "recent": "此玩家最近频繁使用该英雄 - 可能会选"
-  },
-  "rankCell": {
-    "prev": "上赛季段位"
   },
   "ranks": {
     "notCalibrated": "未定级",

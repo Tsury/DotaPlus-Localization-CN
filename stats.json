@@ -48,7 +48,8 @@
     "allRandom": "随机模式",
     "captainsMode": "队长模式",
     "turbo": "快速模式",
-    "captainsDraft": "队长征召"
+    "captainsDraft": "队长征召",
+    "abilityDraft": "技能征召"
   },
   "ranked": "天梯",
   "rankedShort": "R.",

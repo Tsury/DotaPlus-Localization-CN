@@ -537,6 +537,14 @@
         "label": "好友的避开",
         "description": "在好友避开列表中的玩家。",
         "aliases": "好友 避开 声音 提醒"
+      },
+      "draftOpening": {
+        "label": "打开选人时",
+        "description": "在比赛之外打开选人时显示的内容。",
+        "aliases": "选人 打开 启动 最近 比赛 已保存 历史 练习 模拟 空 无",
+        "last": "最近的比赛",
+        "practice": "练习BP",
+        "nothing": "不显示"
       }
     },
     "pool": {

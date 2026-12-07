@@ -761,6 +761,14 @@
         "watching": "选人后显示分路。在此之前，这里显示两名{{position}}玩家。",
         "mine": "选人后显示分路。在此之前，你对阵敌方{{position}}。"
       }
+    },
+    "history": {
+      "played": "{{ago}}的比赛",
+      "playedAt": "比赛时间：{{at}}",
+      "saved": "已保存的比赛",
+      "older": "更早的比赛",
+      "newer": "更近的比赛",
+      "shown": "当前显示"
     }
   }
 }

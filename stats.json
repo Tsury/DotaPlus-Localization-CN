@@ -615,7 +615,8 @@
         "nextPage": "下一页推荐",
         "next": "下一页",
         "previous": "上一页",
-        "none": "没有可显示的英雄。"
+        "none": "没有可显示的英雄。",
+        "midSupports": "辅助不走中路。"
       },
       "counters": {
         "for": "克制英雄：",

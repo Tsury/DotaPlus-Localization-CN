@@ -504,7 +504,7 @@
       },
       "welcomeTour": {
         "label": "再次显示导览",
-        "description": "新版 DotaPlus 的简短导览。",
+        "description": "DotaPlus 简短导览。",
         "aliases": "导览 欢迎 引导 教程 介绍 帮助",
         "button": "开始导览"
       },

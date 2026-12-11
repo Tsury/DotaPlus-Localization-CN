@@ -602,7 +602,8 @@
       "matches": "比赛记录",
       "notes": "笔记",
       "reports": "举报",
-      "avoids": "拉黑"
+      "avoids": "拉黑",
+      "behavior": "行为分"
     },
     "shareLines": {
       "mmr": "你在 Dota 中的最新 MMR。",
@@ -610,7 +611,8 @@
       "matches": "你已保存的和新的比赛。",
       "notes": "你的所有笔记，包括新写的。",
       "reports": "你举报了谁、何时以及原因。比赛中会提醒好友。",
-      "avoids": "你的拉黑名单。比赛中会提醒好友。"
+      "avoids": "你的拉黑名单。比赛中会提醒好友。",
+      "behavior": "你的行为分及其更新。"
     },
     "notShared": {
       "notes": "没有向你分享笔记。",

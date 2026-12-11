@@ -137,5 +137,13 @@
     "busy": "正在重启 Dota 2…",
     "action": "重启 Dota 2",
     "failed": "Dota 2 未能重启。请重试，或自行重启。"
+  },
+  "behavior": {
+    "title": "行为分更新",
+    "to": "至",
+    "commends_other": "次赞扬",
+    "reports_other": "次举报",
+    "view": "查看更新",
+    "close": "关闭"
   }
 }

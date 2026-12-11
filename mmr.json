@@ -131,7 +131,8 @@
       "pp": "PP",
       "stun": "眩晕时长",
       "winRate": "胜率",
-      "xpm": "XPM"
+      "xpm": "XPM",
+      "behavior": "行为分"
     },
     "support": "辅助",
     "tab": "图表",
@@ -865,6 +866,10 @@
     "journal": {
       "label": "日志",
       "hint": "按天分组的比赛，附带游玩日历"
+    },
+    "behavior": {
+      "label": "行为",
+      "hint": "按行为分更新分组的比赛"
     }
   },
   "table": {
@@ -1429,5 +1434,42 @@
     "winRateGames_other": "胜率 · {{count}}场",
     "winRateLower": "胜率",
     "won": "胜"
+  },
+  "behavior": {
+    "update": "行为分更新",
+    "before": "之前",
+    "after": "之后",
+    "change": "变化",
+    "cleanMatches": "无举报比赛",
+    "countOf_other": "{{count}} / {{total}}",
+    "reportedMatches": "被举报比赛",
+    "abandoned": "放弃比赛",
+    "reports": "举报",
+    "commends": "赞扬",
+    "winsLosses": "胜负",
+    "averagePp": "平均 PP",
+    "bestHero": "最佳英雄",
+    "untracked_other": "这 {{total}} 场比赛中有 {{count}} 场未使用 DotaPlus。",
+    "missed_other": "有 {{count}} 次更早的更新未读取。",
+    "first": "DotaPlus 读取的第一次更新。更早的比赛没有更新。",
+    "wl": "胜–负",
+    "next": "下次更新",
+    "nextWait": "计入 Dota 的下次更新",
+    "older": "更早的比赛",
+    "olderWait": "DotaPlus 读取更新之前",
+    "missedGroup": "错过的更新",
+    "missedWait": "计入 DotaPlus 未读取的更新",
+    "matches_other": "场比赛",
+    "clean": "无举报",
+    "ofTotal": "/ {{total}}",
+    "line": "{{name}} 曲线",
+    "mmrLineHelp": "在行为分上绘制你的 MMR。",
+    "ppLineHelp": "在行为分上绘制你的 PP，按 10 场平均。",
+    "periods": "版本与赛季",
+    "periodsHelp": "标出每个版本和天梯赛季的开始。",
+    "noUpdates": "尚未读取到更新",
+    "nextShort": "下次",
+    "bandKey": "更新及其比赛",
+    "ppKey": "，10 场平均"
   }
 }

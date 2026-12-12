@@ -769,6 +769,31 @@
       "older": "更早的比赛",
       "newer": "更近的比赛",
       "shown": "当前显示"
+    },
+    "practice": {
+      "title": "模拟选人",
+      "gameMode": "游戏模式",
+      "firstPick": "先选",
+      "clock": "计时器",
+      "clockTip": "Dota 队长模式计时：第一轮禁用 15 秒，之后 30 秒，每队 2:10 备用时间",
+      "pause": "暂停",
+      "resume": "继续",
+      "undo": "撤销",
+      "reset": "重置",
+      "bans": "禁用",
+      "banHero": "禁用英雄",
+      "heroBanned": "{{hero}} · 已禁用",
+      "clearBan": "清除禁用",
+      "addBan": "添加禁用",
+      "draftComplete": "选人完成",
+      "banPhase": "禁用阶段 {{phase}}",
+      "pickPhase": "挑选阶段 {{phase}}",
+      "reserveTime": "备用时间",
+      "sideBan": "{{side}}禁用",
+      "sidePick": "{{side}}挑选",
+      "chooseStep": "选择{{step}}",
+      "stepHero": "{{hero}} · {{step}}",
+      "stepSkipped": "{{step}}已跳过"
     }
   }
 }

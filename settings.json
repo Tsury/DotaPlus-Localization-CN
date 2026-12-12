@@ -95,6 +95,7 @@
     "enemyPlayers": "敌方玩家",
     "timeOfDay": "时间段",
     "pp": "PP",
+    "mmr": "MMR",
     "reports": "已发送的举报",
     "clear": "清除全部",
     "rangeMinimum": "{{label}}最小值",
@@ -117,6 +118,7 @@
       "enemyPlayers": "敌方玩家",
       "timeOfDay": "时间段",
       "pp": "PP",
+      "mmr": "MMR",
       "reports": "已发送的举报"
     },
     "dayOfWeek": "星期几"

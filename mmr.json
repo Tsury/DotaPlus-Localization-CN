@@ -480,7 +480,10 @@
     },
     "popover": {
       "title": "已发送的举报",
-      "subtitle": "你在本场对局中发送并通过鼠标输入记录的举报。"
+      "subtitle": "你在本场对局中发送并通过鼠标输入记录的举报。",
+      "openInNotes": "点击在笔记中打开该玩家并移除举报",
+      "openInNotesMany": "点击在笔记中打开这 {{count}} 位玩家并移除举报",
+      "openInNotesAria": "在笔记中打开被举报的玩家"
     },
     "columns": {
       "time": "时间",

@@ -317,5 +317,15 @@
     "noteFrom": "{{name}} 的笔记",
     "reportedBy": "由 {{name}} 举报",
     "avoidedBy": "被 {{name}} 拉黑"
+  },
+  "reportsSent": {
+    "reportedAt": "举报于 {{time}}",
+    "importedFromSteam": "从 Steam 导入",
+    "openedFromProfile": "从战绩打开",
+    "remove": "移除举报",
+    "removedTitle": "已移除举报",
+    "undo": "撤销",
+    "removeError": "无法移除举报。",
+    "undoError": "无法恢复举报。"
   }
 }

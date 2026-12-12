@@ -474,6 +474,7 @@
       "autoAcceptMinMatchQuality": {
         "label": "最低比赛质量",
         "help": "DotaPlus 会从匹配弹窗中读取 Valve 向 Dota Plus 会员显示的综合比赛质量。低于所选最低值时会点击“重新匹配”：不会受到惩罚，也不会触发自动接受冷却。如果无法读取弹窗，则不会执行任何点击并会提醒你。",
+        "skipAlert": "比赛未自动接受。请在准备倒计时结束前在 Dota 中手动接受或拒绝。",
         "offDescription": "接受任何比赛。",
         "belowDescription": "低于{{level}}时重新匹配。",
         "aliases": "比赛质量 重新匹配 自动接受 可接受 一般 良好 理想 match quality queue again auto accept",

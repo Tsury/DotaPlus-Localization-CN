@@ -141,7 +141,9 @@
     "live": "实时"
   },
   "eventCompanion": {
-    "title": "Midway of Madness",
+    "packs": {
+      "midway": "Midway of Madness"
+    },
     "ownedOf": "已有 {{have}}/{{need}}",
     "owned": "已有",
     "missing": "缺少",
@@ -170,7 +172,7 @@
     "waitingHero": "等待英雄…",
     "youGet": "获得",
     "itCosts": "花费",
-    "rescueFirst": "先救出这些客人，他们才会出现在后台。",
+    "rescueFirst": "先营救",
     "branch": "分支",
     "cogs": "齿轮方案",
     "bosses": "首领",
@@ -180,12 +182,11 @@
     "resume": "继续轮播",
     "pause": "暂停轮播",
     "paused": "已暂停",
-    "next": "下一项：{{label}} · {{seconds}} 秒",
+    "next": "下一项：{{label}}",
     "updated": "更新于 {{date}}",
     "runTime": "用时",
     "level": "等级",
     "deaths": "死亡",
-    "gold": "金币",
     "runCard": "战绩卡",
     "copyTip": "复制比赛 ID 以分享这局。",
     "copied": "已复制",
@@ -199,6 +200,17 @@
     "difficulty": "难度",
     "difficultyLevel": "难度 {{level}}",
     "lifeTip": "此难度下一条命的金币花费。",
-    "life": "生命 {{gold}}"
+    "life": "生命 {{gold}}",
+    "need": "需要",
+    "goldUnknown": "缺少的部件没有标价。",
+    "seconds": "{{seconds}} 秒",
+    "notReported": "未提供",
+    "outcome": "结果",
+    "cleared": "通关",
+    "fallen": "失败",
+    "act": "幕",
+    "netWorth": "净资产",
+    "allHeroes": "全英雄",
+    "allHeroesTip": "{{name}}及以上难度计入全英雄成就。"
   }
 }

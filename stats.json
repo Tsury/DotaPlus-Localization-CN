@@ -797,6 +797,27 @@
       "chooseStep": "选择{{step}}",
       "stepHero": "{{hero}} · {{step}}",
       "stepSkipped": "{{step}}已跳过"
+    },
+    "lobby": {
+      "viewLabel": "玩家",
+      "viewHint": "当前房间内的玩家",
+      "customGame": "自定义游戏",
+      "typicalRank": "典型段位",
+      "typicalRankTip": "已确认且有奖章玩家的段位中位数",
+      "confirmed": "已确认",
+      "draftHotkey": "选人快捷键",
+      "readOnlyBadge": "5v5 战绩 · 只读",
+      "readOnlyTip": "房间游戏不会影响你的常规 5v5 数据。",
+      "unidentified": "未识别",
+      "noPlayerId": "无玩家 ID",
+      "noListTitle": "玩家列表不可用",
+      "noListBody": "你可以在笔记中查看已保存的笔记。",
+      "team": "队伍 {{number}}",
+      "addNoteFor": "为 {{name}} 添加笔记",
+      "editNoteFor": "编辑 {{name}} 的笔记",
+      "loadingHistory": "正在加载 5v5 战绩…",
+      "limitedHistory_other": "有限的 5v5 战绩（{{count}} 场）",
+      "noSavedHistory": "暂无已保存的 5v5 战绩"
     }
   },
   "midway": {

@@ -87,7 +87,7 @@
     "notLoggedInDescriptionSuffix": "以订阅或恢复 Multicast。",
     "signInButton": "登录",
     "signInFirst": "请先登录 Overwolf。登录窗口现在应该会打开，登录后将继续结账。",
-    "alreadySubscribed": "您已经拥有此订阅。",
+    "alreadySubscribed": "您已拥有 Multicast。促销价仅适用于新订阅，您的方案在已付费期限结束前保持有效。可在 设置 > 订阅 中管理。",
     "planUnavailable": "此订阅选项暂时不可用。请稍后再试。",
     "checkoutFailed": "无法启动订阅结账流程。请稍后再试。",
     "checkoutPriceNotice": "结账时会在付款前显示价格、税费和订阅条款。",

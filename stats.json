@@ -798,5 +798,83 @@
       "stepHero": "{{hero}} · {{step}}",
       "stepSkipped": "{{step}}已跳过"
     }
+  },
+  "midway": {
+    "viewHint": "本局的队友数据",
+    "stages": {
+      "pick": "英雄选择",
+      "strategy": "策略时间"
+    },
+    "you": "你",
+    "queuedWithYou": "与你组队",
+    "revealsWhenDraftEnds": "选人结束后显示",
+    "yourParty": "你的队伍",
+    "privateProfile": "私密资料",
+    "noRunsYet": "暂无记录",
+    "cleared": "已通关",
+    "played": "已游玩",
+    "longClears": "长局通关",
+    "lowSample": "样本偏少",
+    "clearedFailed": "通关–失败",
+    "topHeroes": "常用英雄",
+    "waitingTeammates": "等待队友数据…",
+    "playerFallback": "玩家 #{{id}}",
+    "columns": {
+      "player": "玩家",
+      "playstyle": "风格",
+      "difficulty": "难度",
+      "impact": "影响力",
+      "runs": "局数",
+      "clearRate": "通关率",
+      "dps": "DPS",
+      "bossDps": "首领 DPS",
+      "deaths": "死亡",
+      "lives": "生命",
+      "antiques": "古董"
+    },
+    "tags": {
+      "boss": "首领杀手",
+      "wave": "清波主力",
+      "craft": "工匠",
+      "survive": "生存专家",
+      "lives": "买命大户"
+    },
+    "squadRead": {
+      "label": "小队速览",
+      "leadsBoss": "首领伤害第一，{{share}}%",
+      "boughtLives_other": "购买了 {{count}} 条命",
+      "lowSample_other": "{{count}} 人样本偏少",
+      "withoutRuns_other": "{{count}} 人暂无记录"
+    },
+    "tips": {
+      "diffCleared": "最高通关难度：{{level}}",
+      "diffPlayed": "最高游玩难度：{{level}}。暂无通关记录。",
+      "longClears": "持续 42 分钟及以上的胜利。",
+      "lowSample": "局数过少，暂不计算通关率和影响力。",
+      "impact": "影响力 {{score}}/100，按难度加权。",
+      "impactRanked": "影响力 {{score}}/100，按难度加权。在 {{pool}} 名记录玩家中排第 {{rank}}。",
+      "clearRate": "{{runs}} 局中通关 {{wins}} 局。",
+      "clearRateSmoothed": "因局数较少已平滑处理。",
+      "record": "{{wins}} 次通关，{{losses}} 次失败。",
+      "heroRuns_other": "{{count}} 局",
+      "tagBoss": "首领伤害领先同难度 {{beats}}% 的玩家。",
+      "tagWave": "总伤害领先同难度 {{beats}}% 的玩家。",
+      "tagCraft": "合成古董数领先同难度 {{beats}}% 的玩家。",
+      "tagSurvive": "生存表现领先同难度 {{beats}}% 的玩家。",
+      "tagLives": "购买生命数领先同难度 {{beats}}% 的玩家。",
+      "dps": "占全队伤害 {{share}}%：本局造成 {{damage}} 伤害。",
+      "bossDps": "占全队首领伤害 {{share}}%。Cogliacci 承受 {{cogliacci}} / {{bossDamage}}。",
+      "deathsRun": "记录对局中的死亡次数。",
+      "deathsAvg": "场均死亡次数。",
+      "lives": "记录对局中购买的生命次数。",
+      "antiques": "记录对局中合成的古董数量。",
+      "bigShare": "占比很高。",
+      "smallShare": "占比偏低。",
+      "verySmallShare": "占比极低。",
+      "few": "很少。",
+      "many": "较多。",
+      "tooMany": "过多。",
+      "noneBuilt": "未合成。"
+    }
   }
 }

@@ -142,7 +142,7 @@
   },
   "eventCompanion": {
     "packs": {
-      "midway": "Midway of Madness"
+      "midway": "迷乱奇境"
     },
     "ownedOf": "已有 {{have}}/{{need}}",
     "owned": "已有",
@@ -152,7 +152,7 @@
     "ready": "可合成",
     "oneAway": "差 1 件",
     "scroll": "卷轴 · {{gold}} 金币",
-    "eggTipOn": "在下一个首领之后把蛋带回，Eggmund 会给你奖励。死亡时蛋会碎。",
+    "eggTipOn": "在下一个首领之后把蛋带回，蛋叔会给你奖励。死亡时蛋会碎。",
     "eggTipOff": "携带易碎之蛋时亮起。",
     "egg": "易碎之蛋",
     "eggOff": "未携带",

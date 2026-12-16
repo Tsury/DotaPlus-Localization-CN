@@ -196,7 +196,7 @@
     "matchId": "比赛 ID",
     "built": "已合成",
     "live": "实时",
-    "phaseTip": "自动切换：进行中显示实时，结束后打开战绩卡，读取录像后显示详情。",
+    "phaseTip": "自动切换",
     "phase": "阶段",
     "clock": "时间",
     "difficultyTip": "在每局之间保留。",

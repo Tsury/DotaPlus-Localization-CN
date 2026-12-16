@@ -234,6 +234,9 @@
     "teammate": "队友",
     "noBossDamage": "未记录到首领伤害。",
     "actNumber": "第 {{act}} 幕",
-    "roundReached": "第 {{round}} 轮"
+    "roundReached": "第 {{round}} 轮",
+    "boardHint": "古董、首领与活动参考",
+    "teammates": "队友",
+    "teammatesHint": "本局的队友数据"
   }
 }

@@ -49,6 +49,7 @@
     "target": "目标",
     "level": "等级 {{level}}",
     "levelShort": "{{level}} 级",
+    "teamNumber": "队伍 {{number}}",
     "netWorth": "净资产",
     "killStreak_other": "{{count}} 连杀",
     "timeLeft": "剩余时间",

@@ -401,8 +401,7 @@
         "formTip_other": "最近 {{count}} 场比赛的战绩和每场结果，最新的在前。",
         "pp": "每场 PP",
         "ppTip_other": "最近 {{count}} 场比赛的 PP，最早的在前，附平均值和最佳值。",
-        "mutual": "同队 · 对阵",
-        "mutualTip": "你与该玩家同队时和对阵时的战绩。"
+        "mutual": "同队 · 对阵"
       },
       "inARow": "连续",
       "matchCount_other": "{{count}} 场",
@@ -489,8 +488,7 @@
         "pick": "选人顺序",
         "board": "排行榜名次",
         "form": "近况",
-        "pp": "每场 PP",
-        "mutual": "与你的战绩"
+        "pp": "每场 PP"
       },
       "sortBy": "按{{column}}排序",
       "sortHint": "点击列标题在各队内排序",

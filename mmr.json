@@ -1043,8 +1043,24 @@
         "whereSteam": "或 Steam 个人资料链接末尾：steamcommunity.com/profiles/76561198041522189"
       },
       "rankup": {
-        "title": "升段所需胜场",
-        "sub": "根据最近比赛估算"
+        "sub": "段位进度",
+        "promotion": "再赢 <strong>1</strong> 场即可晋级 <b>{{goal}}</b>",
+        "wins_other": "再赢 <strong>{{count}}</strong> 场升至 <b>{{goal}}</b>",
+        "left": "还差 {{remaining}} MMR",
+        "pace": "胜率 {{rate}}，约需 {{matches}}",
+        "window_other": "最近 {{count}} 场天梯赛",
+        "record": "{{wins}} 胜 – {{losses}} 负",
+        "average": "每场平均净增 MMR",
+        "estimate": "预计场次",
+        "formula": "{{remaining}} MMR ÷ ({{net}} ÷ {{n}})，向上取整",
+        "short": "比赛场次不足",
+        "needMatches": "至少需要 10 场近期天梯赛。",
+        "even": "胜率需超过 50%",
+        "needWins": "近期天梯赛胜率超过 50% 才能估算。",
+        "flat": "MMR 未增长",
+        "needGain": "MMR 净增量必须为正。",
+        "missing": "MMR 数据不全",
+        "needMmr": "部分天梯赛缺少可靠的 MMR 变化数据。"
       },
       "tools": {
         "open": "在 {{site}} 打开资料",
@@ -1329,15 +1345,11 @@
       "noMatches": "没有比赛"
     },
     "heroes": {
-      "toNext": "距下一段位 {{n}}%",
-      "confidence": "置信度 {{n}}%",
       "noMmr": "尚未记录 MMR",
       "rankSub": "段位和 MMR",
-      "toNextShort": "距下一段位",
+      "progress": "进度",
       "calibrating": "低于此值为定级",
       "noMmrNote": "尚未记录 MMR。",
-      "winsToNext": "预计升段所需胜场",
-      "perWin": "每场胜利平均获得的 MMR",
       "seasonWins_other": "{{count}} 场中胜 {{wins}} 场",
       "winRateTip": "胜率 · {{season}}",
       "pp": "赛季平均",

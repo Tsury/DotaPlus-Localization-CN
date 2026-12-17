@@ -817,7 +817,11 @@
       "editNoteFor": "编辑 {{name}} 的笔记",
       "loadingHistory": "正在加载 5v5 战绩…",
       "limitedHistory_other": "有限的 5v5 战绩（{{count}} 场）",
-      "noSavedHistory": "暂无已保存的 5v5 战绩"
+      "noSavedHistory": "暂无已保存的 5v5 战绩",
+      "intro": "选人界面在每个房间只自动打开一次。可查看段位和近期 5v5 比赛（如有）。点击名字可添加或编辑笔记。用选人快捷键重新打开。",
+      "introOff": "自动打开已关闭。用选人快捷键重新打开，或在设置中重新开启。",
+      "turnOffAutoOpen": "关闭自动打开",
+      "dismiss": "关闭"
     }
   },
   "midway": {

@@ -342,6 +342,10 @@
         "label": "连接到比赛时",
         "description": "关闭后，DotaPlus 只能用快捷键打开。"
       },
+      "lobbyProfilesAutoOpen": {
+        "label": "在自定义游戏和 PvE 中",
+        "description": "进入时打开一次房间玩家资料。关闭后选人快捷键依然可用。"
+      },
       "showAfterMatch": {
         "label": "比赛结束后"
       },

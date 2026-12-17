@@ -1052,15 +1052,13 @@
         "record": "{{wins}} 胜 – {{losses}} 负",
         "average": "每场平均净增 MMR",
         "estimate": "预计场次",
-        "formula": "{{remaining}} MMR ÷ ({{net}} ÷ {{n}})，向上取整",
+        "formula": "{{remaining}} MMR ÷ 每场 {{average}}，向上取整",
         "short": "比赛场次不足",
         "needMatches": "至少需要 10 场近期天梯赛。",
         "even": "胜率需超过 50%",
         "needWins": "近期天梯赛胜率超过 50% 才能估算。",
         "flat": "MMR 未增长",
-        "needGain": "MMR 净增量必须为正。",
-        "missing": "MMR 数据不全",
-        "needMmr": "部分天梯赛缺少可靠的 MMR 变化数据。"
+        "needGain": "MMR 净增量必须为正。"
       },
       "tools": {
         "open": "在 {{site}} 打开资料",

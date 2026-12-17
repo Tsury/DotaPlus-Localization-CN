@@ -387,7 +387,7 @@
         "withMeTitle": "与你同队或对阵",
         "clickToSort": "点击排序",
         "withMeAllies": "队友：一起打过的场次和胜率。",
-        "withMeEnemies": "对手：互相对阵的场次，以及他们对你的胜率。",
+        "withMeEnemies": "对手：互相对阵的场次，以及你对他们的胜率。",
         "periodSub": "场次与胜率",
         "usualAllHeroes": "统计该时段内的所有英雄。",
         "usualHover": "悬停图标查看名称和占比。",
@@ -688,7 +688,7 @@
     },
     "cards": {
       "assign": "指定英雄",
-      "theirRate": "他们在这些比赛中的胜率",
+      "yourRate": "你在这些比赛中的胜率",
       "teamRank": "{{side}}平均段位"
     },
     "periodShort": {

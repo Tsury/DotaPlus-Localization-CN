@@ -688,7 +688,7 @@
     },
     "cards": {
       "assign": "指定英雄",
-      "theirRate": "他们在这些比赛中的胜率",
+      "yourRate": "你在这些比赛中的胜率",
       "teamRank": "{{side}}平均段位"
     },
     "periodShort": {
